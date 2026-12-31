@@ -1,0 +1,72 @@
+[
+  {
+    "id": "P09",
+    "rule": "The plan must send a letter confirming it got the grievance within five calendar days.",
+    "apl_quote": "MCPs must provide written acknowledgment to the member that is dated and postmarked within five calendar days of receipt of the grievance.",
+    "apl_chunk_id": "APL21-011_023_Policy.III.C.1",
+    "apl_page": 12,
+    "expected_policy_chunk_id": "CGA024_040_VI.G",
+    "status": "unverified",
+    "note": "CGA024_056_VI.Q says the same thing, so either chunk could count as correct."
+  },
+  {
+    "id": "P10",
+    "rule": "A provider can only appeal for a member if the member has agreed to it in writing.",
+    "apl_quote": "Appeals filed by the provider on behalf of the member require written consent from the member.",
+    "apl_chunk_id": "APL21-011_028_Policy.IV.B",
+    "apl_page": 14,
+    "expected_policy_chunk_id": "CGA024_060_VII.A",
+    "status": "unverified",
+    "note": "Possible real gap: this chunk lets providers appeal but does not mention written consent."
+  },
+  {
+    "id": "P11",
+    "rule": "Whoever makes the final call on a grievance or appeal must be someone who had no part in earlier decisions about it.",
+    "apl_quote": "The MCP must ensure that the person making the final decision for the proposed resolution of a grievance or appeal has not participated in any prior decisions related to the grievance or appeal.",
+    "apl_chunk_id": "APL21-011_059_Policy.VII.M",
+    "apl_page": 23,
+    "expected_policy_chunk_id": "CGA024_065_VII.D.1",
+    "status": "unverified",
+    "note": "CGA024_066_VII.D.2 covers non-medical appeals. Both add an exception (\"unless the final decision is in favor of the member\") that the APL sentence does not have, and neither covers grievances."
+  },
+  {
+    "id": "P12",
+    "rule": "At least every three months, the grievance and appeal records must go to the plan's quality committee.",
+    "apl_quote": "The written record of grievances and appeals must be submitted at least quarterly to the MCP’s quality assurance committee for systematic aggregation and analysis for quality improvement.",
+    "apl_chunk_id": "APL21-011_053_Policy.VII.G",
+    "apl_page": 22,
+    "expected_policy_chunk_id": "CGA024_083_IX.B",
+    "status": "unverified",
+    "note": ""
+  },
+  {
+    "id": "P13",
+    "rule": "The plan must not treat members worse because they complained.",
+    "apl_quote": "The MCP must assure that there is no discrimination against a member on the grounds that the member filed a grievance or appeal.",
+    "apl_chunk_id": "APL21-011_057_Policy.VII.K",
+    "apl_page": 23,
+    "expected_policy_chunk_id": "CGA024_055_VI.P",
+    "status": "unverified",
+    "note": "CGA024_030_VI.A also says this, in one item of a long list."
+  },
+  {
+    "id": "P14",
+    "rule": "Members can look through everything in their appeal folder at no cost, early enough to use it before the decision.",
+    "apl_quote": "This information must be provided free of charge and sufficiently in advance of the resolution timeframe.",
+    "apl_chunk_id": "APL21-011_061_Policy.VII.O",
+    "apl_page": 24,
+    "expected_policy_chunk_id": "CGA024_062_VII.B.2",
+    "status": "unverified",
+    "note": "Possible partial gap: this chunk gives access but not \"free of charge\". CGA024_069_VII.E.1 and CGA024_086_XII mention free copies."
+  },
+  {
+    "id": "P15",
+    "rule": "Urgent grievances must be settled within 72 hours.",
+    "apl_quote": "MCPs must apply the federal timeframe for resolving expedited appeals (72 hours) to expedited grievances.",
+    "apl_chunk_id": "APL21-011_026_Policy.III.E",
+    "apl_page": 13,
+    "expected_policy_chunk_id": "CGA024_058_VI.R.2",
+    "status": "unverified",
+    "note": "CGA024_046_VI.H.2 also gives the 72 hours."
+  }
+]
