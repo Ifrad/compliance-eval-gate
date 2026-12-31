@@ -1,0 +1,1265 @@
+{
+ "model": "nomic-embed-text",
+ "rules_file": "data/rules.json",
+ "chunks": 90,
+ "pieces": 493,
+ "setups": {
+  "baseline": {
+   "search_in": "chunks",
+   "search_with": [
+    "rule"
+   ]
+  },
+  "A": {
+   "search_in": "chunks",
+   "search_with": [
+    "apl_quote"
+   ]
+  },
+  "B": {
+   "search_in": "chunks",
+   "search_with": [
+    "rule",
+    "apl_quote"
+   ]
+  },
+  "C": {
+   "search_in": "pieces",
+   "search_with": [
+    "rule"
+   ]
+  },
+  "D": {
+   "search_in": "pieces",
+   "search_with": [
+    "rule",
+    "apl_quote"
+   ]
+  }
+ },
+ "results": {
+  "baseline": {
+   "keyword": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 2,
+     "R04": 11,
+     "R05": 1,
+     "R06": 2,
+     "R07": 53,
+     "R08": 16
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_068_VII.E.1",
+      "CGA024_069_VII.E.1",
+      "CGA024_056_VI.Q",
+      "CGA024_040_VI.G"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_068_VII.E.1",
+      "CGA024_040_VI.G"
+     ],
+     "R03": [
+      "CGA024_080_VIII.H",
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_063_VII.B.3",
+      "CGA024_068_VII.E.1"
+     ],
+     "R04": [
+      "CGA024_038_VI.F",
+      "CGA024_034_VI.E",
+      "CGA024_060_VII.A",
+      "CGA024_035_VI.E.1",
+      "CGA024_039_VI.F.1"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_022_III.S",
+      "CGA024_053_VI.N",
+      "CGA024_030_VI.A",
+      "CGA024_060_VII.A"
+     ],
+     "R06": [
+      "CGA024_006_III.C",
+      "CGA024_067_VII.D.3",
+      "CGA024_041_VI.G.2",
+      "CGA024_060_VII.A",
+      "CGA024_064_VII.C"
+     ],
+     "R07": [
+      "CGA024_044_VI.H",
+      "CGA024_073_VIII.C.2",
+      "CGA024_061_VII.B.1",
+      "CGA024_078_VIII.F",
+      "CGA024_012_III.I"
+     ],
+     "R08": [
+      "CGA024_051_VI.L",
+      "CGA024_057_VI.R.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_060_VII.A",
+      "CGA024_075_VIII.C.4"
+     ]
+    },
+    "top1": 3,
+    "top3": 5,
+    "top5": 5,
+    "better": [],
+    "worse": []
+   },
+   "meaning": {
+    "ranks": {
+     "R01": 1,
+     "R02": 5,
+     "R03": 3,
+     "R04": 4,
+     "R05": 1,
+     "R06": 1,
+     "R07": 41,
+     "R08": 24
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_068_VII.E.1"
+     ],
+     "R02": [
+      "CGA024_080_VIII.H",
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_069_VII.E.1",
+      "CGA024_070_VIII.A"
+     ],
+     "R03": [
+      "CGA024_060_VII.A",
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_062_VII.B.2"
+     ],
+     "R04": [
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_062_VII.B.2",
+      "CGA024_033_VI.D",
+      "CGA024_056_VI.Q"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q",
+      "CGA024_058_VI.R.2",
+      "CGA024_022_III.S"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_061_VII.B.1"
+     ],
+     "R07": [
+      "CGA024_033_VI.D",
+      "CGA024_055_VI.P",
+      "CGA024_036_VI.E.2",
+      "CGA024_061_VII.B.1",
+      "CGA024_037_VI.E.3"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_082_IX.A",
+      "CGA024_040_VI.G",
+      "CGA024_059_VI.S",
+      "CGA024_056_VI.Q"
+     ]
+    },
+    "top1": 3,
+    "top3": 4,
+    "top5": 6,
+    "better": [],
+    "worse": []
+   },
+   "combined": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 2,
+     "R04": 5,
+     "R05": 1,
+     "R06": 1,
+     "R07": 54,
+     "R08": 20
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_062_VII.B.2",
+      "CGA024_056_VI.Q"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_080_VIII.H",
+      "CGA024_068_VII.E.1",
+      "CGA024_063_VII.B.3"
+     ],
+     "R03": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_060_VII.A"
+     ],
+     "R04": [
+      "CGA024_034_VI.E",
+      "CGA024_038_VI.F",
+      "CGA024_062_VII.B.2",
+      "CGA024_037_VI.E.3",
+      "CGA024_033_VI.D"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_022_III.S",
+      "CGA024_056_VI.Q",
+      "CGA024_040_VI.G",
+      "CGA024_053_VI.N"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_006_III.C"
+     ],
+     "R07": [
+      "CGA024_061_VII.B.1",
+      "CGA024_073_VIII.C.2",
+      "CGA024_012_III.I",
+      "CGA024_055_VI.P",
+      "CGA024_035_VI.E.1"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_059_VI.S",
+      "CGA024_082_IX.A",
+      "CGA024_084_X",
+      "CGA024_053_VI.N"
+     ]
+    },
+    "top1": 4,
+    "top3": 5,
+    "top5": 6,
+    "better": [],
+    "worse": []
+   }
+  },
+  "A": {
+   "keyword": {
+    "ranks": {
+     "R01": 1,
+     "R02": 5,
+     "R03": 1,
+     "R04": 7,
+     "R05": 1,
+     "R06": 1,
+     "R07": 1,
+     "R08": 15
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_070_VIII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_040_VI.G"
+     ],
+     "R02": [
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_075_VIII.C.4",
+      "CGA024_070_VIII.A"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_080_VIII.H",
+      "CGA024_075_VIII.C.4",
+      "CGA024_005_III.B"
+     ],
+     "R04": [
+      "CGA024_057_VI.R.1",
+      "CGA024_060_VII.A",
+      "CGA024_035_VI.E.1",
+      "CGA024_055_VI.P",
+      "CGA024_038_VI.F"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_069_VII.E.1",
+      "CGA024_022_III.S",
+      "CGA024_060_VII.A"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_009_III.F",
+      "CGA024_068_VII.E.1",
+      "CGA024_056_VI.Q"
+     ],
+     "R07": [
+      "CGA024_016_III.M",
+      "CGA024_060_VII.A",
+      "CGA024_049_VI.J",
+      "CGA024_085_XI",
+      "CGA024_050_VI.K"
+     ],
+     "R08": [
+      "CGA024_058_VI.R.2",
+      "CGA024_040_VI.G",
+      "CGA024_068_VII.E.1",
+      "CGA024_056_VI.Q",
+      "CGA024_060_VII.A"
+     ]
+    },
+    "top1": 5,
+    "top3": 5,
+    "top5": 6,
+    "better": [
+     "R03",
+     "R04",
+     "R06",
+     "R07",
+     "R08"
+    ],
+    "worse": [
+     "R02"
+    ]
+   },
+   "meaning": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 6,
+     "R04": 9,
+     "R05": 1,
+     "R06": 2,
+     "R07": 1,
+     "R08": 45
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_079_VIII.G",
+      "CGA024_063_VII.B.3",
+      "CGA024_075_VIII.C.4"
+     ],
+     "R03": [
+      "CGA024_060_VII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_047_VI.H.3",
+      "CGA024_067_VII.D.3",
+      "CGA024_058_VI.R.2"
+     ],
+     "R04": [
+      "CGA024_037_VI.E.3",
+      "CGA024_060_VII.A",
+      "CGA024_002_I",
+      "CGA024_083_IX.B",
+      "CGA024_057_VI.R.1"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q",
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2"
+     ],
+     "R06": [
+      "CGA024_060_VII.A",
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_044_VI.H",
+      "CGA024_068_VII.E.1"
+     ],
+     "R07": [
+      "CGA024_016_III.M",
+      "CGA024_033_VI.D",
+      "CGA024_041_VI.G.2",
+      "CGA024_055_VI.P",
+      "CGA024_083_IX.B"
+     ],
+     "R08": [
+      "CGA024_062_VII.B.2",
+      "CGA024_060_VII.A",
+      "CGA024_058_VI.R.2",
+      "CGA024_040_VI.G",
+      "CGA024_057_VI.R.1"
+     ]
+    },
+    "top1": 4,
+    "top3": 5,
+    "top5": 5,
+    "better": [
+     "R02",
+     "R07"
+    ],
+    "worse": [
+     "R03",
+     "R04",
+     "R06",
+     "R08"
+    ]
+   },
+   "combined": {
+    "ranks": {
+     "R01": 1,
+     "R02": 2,
+     "R03": 2,
+     "R04": 5,
+     "R05": 1,
+     "R06": 1,
+     "R07": 1,
+     "R08": 26
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_080_VIII.H",
+      "CGA024_062_VII.B.2",
+      "CGA024_068_VII.E.1"
+     ],
+     "R02": [
+      "CGA024_080_VIII.H",
+      "CGA024_070_VIII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_075_VIII.C.4"
+     ],
+     "R03": [
+      "CGA024_080_VIII.H",
+      "CGA024_069_VII.E.1",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_058_VI.R.2"
+     ],
+     "R04": [
+      "CGA024_060_VII.A",
+      "CGA024_057_VI.R.1",
+      "CGA024_038_VI.F",
+      "CGA024_037_VI.E.3",
+      "CGA024_033_VI.D"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_060_VII.A",
+      "CGA024_022_III.S",
+      "CGA024_040_VI.G"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_044_VI.H",
+      "CGA024_060_VII.A"
+     ],
+     "R07": [
+      "CGA024_016_III.M",
+      "CGA024_041_VI.G.2",
+      "CGA024_049_VI.J",
+      "CGA024_044_VI.H",
+      "CGA024_060_VII.A"
+     ],
+     "R08": [
+      "CGA024_058_VI.R.2",
+      "CGA024_040_VI.G",
+      "CGA024_060_VII.A",
+      "CGA024_068_VII.E.1",
+      "CGA024_057_VI.R.1"
+     ]
+    },
+    "top1": 4,
+    "top3": 6,
+    "top5": 7,
+    "better": [
+     "R07"
+    ],
+    "worse": [
+     "R02",
+     "R08"
+    ]
+   }
+  },
+  "B": {
+   "keyword": {
+    "ranks": {
+     "R01": 1,
+     "R02": 3,
+     "R03": 1,
+     "R04": 7,
+     "R05": 1,
+     "R06": 1,
+     "R07": 13,
+     "R08": 14
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_068_VII.E.1",
+      "CGA024_070_VIII.A",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q"
+     ],
+     "R02": [
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_070_VIII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_075_VIII.C.4"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_067_VII.D.3",
+      "CGA024_075_VIII.C.4"
+     ],
+     "R04": [
+      "CGA024_060_VII.A",
+      "CGA024_038_VI.F",
+      "CGA024_035_VI.E.1",
+      "CGA024_055_VI.P",
+      "CGA024_034_VI.E"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_022_III.S",
+      "CGA024_056_VI.Q",
+      "CGA024_053_VI.N",
+      "CGA024_060_VII.A"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_044_VI.H",
+      "CGA024_060_VII.A",
+      "CGA024_030_VI.A"
+     ],
+     "R07": [
+      "CGA024_044_VI.H",
+      "CGA024_060_VII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_014_III.K",
+      "CGA024_012_III.I"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_058_VI.R.2",
+      "CGA024_030_VI.A"
+     ]
+    },
+    "top1": 4,
+    "top3": 5,
+    "top5": 5,
+    "better": [
+     "R03",
+     "R04",
+     "R06",
+     "R07",
+     "R08"
+    ],
+    "worse": [
+     "R02"
+    ]
+   },
+   "meaning": {
+    "ranks": {
+     "R01": 1,
+     "R02": 2,
+     "R03": 4,
+     "R04": 3,
+     "R05": 1,
+     "R06": 1,
+     "R07": 15,
+     "R08": 39
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_067_VII.D.3"
+     ],
+     "R02": [
+      "CGA024_080_VIII.H",
+      "CGA024_070_VIII.A",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_062_VII.B.2"
+     ],
+     "R03": [
+      "CGA024_060_VII.A",
+      "CGA024_067_VII.D.3",
+      "CGA024_080_VIII.H",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3"
+     ],
+     "R04": [
+      "CGA024_057_VI.R.1",
+      "CGA024_037_VI.E.3",
+      "CGA024_033_VI.D",
+      "CGA024_060_VII.A",
+      "CGA024_038_VI.F"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q",
+      "CGA024_058_VI.R.2",
+      "CGA024_022_III.S"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_062_VII.B.2",
+      "CGA024_068_VII.E.1"
+     ],
+     "R07": [
+      "CGA024_033_VI.D",
+      "CGA024_055_VI.P",
+      "CGA024_041_VI.G.2",
+      "CGA024_061_VII.B.1",
+      "CGA024_037_VI.E.3"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_058_VI.R.2",
+      "CGA024_062_VII.B.2",
+      "CGA024_056_VI.Q"
+     ]
+    },
+    "top1": 3,
+    "top3": 5,
+    "top5": 6,
+    "better": [
+     "R02",
+     "R04",
+     "R07"
+    ],
+    "worse": [
+     "R03",
+     "R08"
+    ]
+   },
+   "combined": {
+    "ranks": {
+     "R01": 1,
+     "R02": 2,
+     "R03": 1,
+     "R04": 4,
+     "R05": 1,
+     "R06": 1,
+     "R07": 9,
+     "R08": 19
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_062_VII.B.2",
+      "CGA024_063_VII.B.3"
+     ],
+     "R02": [
+      "CGA024_080_VIII.H",
+      "CGA024_070_VIII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_075_VIII.C.4"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_080_VIII.H",
+      "CGA024_067_VII.D.3",
+      "CGA024_063_VII.B.3",
+      "CGA024_060_VII.A"
+     ],
+     "R04": [
+      "CGA024_060_VII.A",
+      "CGA024_038_VI.F",
+      "CGA024_037_VI.E.3",
+      "CGA024_033_VI.D",
+      "CGA024_034_VI.E"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_022_III.S",
+      "CGA024_040_VI.G",
+      "CGA024_060_VII.A"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_060_VII.A",
+      "CGA024_044_VI.H",
+      "CGA024_068_VII.E.1"
+     ],
+     "R07": [
+      "CGA024_041_VI.G.2",
+      "CGA024_055_VI.P",
+      "CGA024_012_III.I",
+      "CGA024_061_VII.B.1",
+      "CGA024_044_VI.H"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_058_VI.R.2",
+      "CGA024_040_VI.G",
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2"
+     ]
+    },
+    "top1": 4,
+    "top3": 5,
+    "top5": 6,
+    "better": [
+     "R03",
+     "R04",
+     "R07",
+     "R08"
+    ],
+    "worse": [
+     "R02"
+    ]
+   }
+  },
+  "C": {
+   "keyword": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 1,
+     "R04": 9,
+     "R05": 4,
+     "R06": 4,
+     "R07": 68,
+     "R08": 5
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_070_VIII.A",
+      "CGA024_063_VII.B.3"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_073_VIII.C.2"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_080_VIII.H",
+      "CGA024_067_VII.D.3",
+      "CGA024_064_VII.C",
+      "CGA024_060_VII.A"
+     ],
+     "R04": [
+      "CGA024_038_VI.F",
+      "CGA024_085_XI",
+      "CGA024_034_VI.E",
+      "CGA024_035_VI.E.1",
+      "CGA024_037_VI.E.3"
+     ],
+     "R05": [
+      "CGA024_041_VI.G.2",
+      "CGA024_022_III.S",
+      "CGA024_056_VI.Q",
+      "CGA024_057_VI.R.1",
+      "CGA024_053_VI.N"
+     ],
+     "R06": [
+      "CGA024_064_VII.C",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_067_VII.D.3",
+      "CGA024_069_VII.E.1"
+     ],
+     "R07": [
+      "CGA024_044_VI.H",
+      "CGA024_061_VII.B.1",
+      "CGA024_012_III.I",
+      "CGA024_073_VIII.C.2",
+      "CGA024_065_VII.D.1"
+     ],
+     "R08": [
+      "CGA024_051_VI.L",
+      "CGA024_057_VI.R.1",
+      "CGA024_041_VI.G.2",
+      "CGA024_060_VII.A",
+      "CGA024_085_XI"
+     ]
+    },
+    "top1": 3,
+    "top3": 3,
+    "top5": 6,
+    "better": [
+     "R03",
+     "R04",
+     "R08"
+    ],
+    "worse": [
+     "R05",
+     "R06",
+     "R07"
+    ]
+   },
+   "meaning": {
+    "ranks": {
+     "R01": 1,
+     "R02": 7,
+     "R03": 1,
+     "R04": 5,
+     "R05": 2,
+     "R06": 3,
+     "R07": 37,
+     "R08": 27
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_062_VII.B.2",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1"
+     ],
+     "R02": [
+      "CGA024_060_VII.A",
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_062_VII.B.2",
+      "CGA024_069_VII.E.1"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_062_VII.B.2"
+     ],
+     "R04": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_062_VII.B.2",
+      "CGA024_040_VI.G",
+      "CGA024_033_VI.D"
+     ],
+     "R05": [
+      "CGA024_056_VI.Q",
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_041_VI.G.2",
+      "CGA024_058_VI.R.2"
+     ],
+     "R06": [
+      "CGA024_069_VII.E.1",
+      "CGA024_060_VII.A",
+      "CGA024_067_VII.D.3",
+      "CGA024_063_VII.B.3",
+      "CGA024_062_VII.B.2"
+     ],
+     "R07": [
+      "CGA024_055_VI.P",
+      "CGA024_037_VI.E.3",
+      "CGA024_012_III.I",
+      "CGA024_033_VI.D",
+      "CGA024_036_VI.E.2"
+     ],
+     "R08": [
+      "CGA024_082_IX.A",
+      "CGA024_040_VI.G",
+      "CGA024_057_VI.R.1",
+      "CGA024_035_VI.E.1",
+      "CGA024_056_VI.Q"
+     ]
+    },
+    "top1": 2,
+    "top3": 4,
+    "top5": 5,
+    "better": [
+     "R03",
+     "R07"
+    ],
+    "worse": [
+     "R02",
+     "R04",
+     "R05",
+     "R06",
+     "R08"
+    ]
+   },
+   "combined": {
+    "ranks": {
+     "R01": 1,
+     "R02": 3,
+     "R03": 1,
+     "R04": 2,
+     "R05": 3,
+     "R06": 4,
+     "R07": 55,
+     "R08": 14
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_068_VII.E.1",
+      "CGA024_062_VII.B.2"
+     ],
+     "R02": [
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_070_VIII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_080_VIII.H",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3"
+     ],
+     "R04": [
+      "CGA024_034_VI.E",
+      "CGA024_033_VI.D",
+      "CGA024_055_VI.P",
+      "CGA024_036_VI.E.2",
+      "CGA024_035_VI.E.1"
+     ],
+     "R05": [
+      "CGA024_056_VI.Q",
+      "CGA024_041_VI.G.2",
+      "CGA024_057_VI.R.1",
+      "CGA024_022_III.S",
+      "CGA024_040_VI.G"
+     ],
+     "R06": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_067_VII.D.3",
+      "CGA024_061_VII.B.1"
+     ],
+     "R07": [
+      "CGA024_012_III.I",
+      "CGA024_037_VI.E.3",
+      "CGA024_055_VI.P",
+      "CGA024_061_VII.B.1",
+      "CGA024_040_VI.G"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_035_VI.E.1",
+      "CGA024_040_VI.G",
+      "CGA024_051_VI.L",
+      "CGA024_033_VI.D"
+     ]
+    },
+    "top1": 2,
+    "top3": 5,
+    "top5": 6,
+    "better": [
+     "R03",
+     "R04",
+     "R08"
+    ],
+    "worse": [
+     "R02",
+     "R05",
+     "R06",
+     "R07"
+    ]
+   }
+  },
+  "D": {
+   "keyword": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 1,
+     "R04": 3,
+     "R05": 1,
+     "R06": 1,
+     "R07": 17,
+     "R08": 2
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_063_VII.B.3",
+      "CGA024_070_VIII.A",
+      "CGA024_068_VII.E.1"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_073_VIII.C.2"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_053_VI.N",
+      "CGA024_063_VII.B.3",
+      "CGA024_080_VIII.H"
+     ],
+     "R04": [
+      "CGA024_055_VI.P",
+      "CGA024_085_XI",
+      "CGA024_033_VI.D",
+      "CGA024_034_VI.E",
+      "CGA024_035_VI.E.1"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_041_VI.G.2",
+      "CGA024_022_III.S",
+      "CGA024_047_VI.H.3"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_061_VII.B.1"
+     ],
+     "R07": [
+      "CGA024_044_VI.H",
+      "CGA024_012_III.I",
+      "CGA024_041_VI.G.2",
+      "CGA024_056_VI.Q",
+      "CGA024_037_VI.E.3"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_085_XI",
+      "CGA024_060_VII.A",
+      "CGA024_058_VI.R.2",
+      "CGA024_041_VI.G.2"
+     ]
+    },
+    "top1": 5,
+    "top3": 7,
+    "top5": 7,
+    "better": [
+     "R03",
+     "R04",
+     "R06",
+     "R07",
+     "R08"
+    ],
+    "worse": []
+   },
+   "meaning": {
+    "ranks": {
+     "R01": 1,
+     "R02": 4,
+     "R03": 1,
+     "R04": 12,
+     "R05": 2,
+     "R06": 1,
+     "R07": 13,
+     "R08": 21
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_062_VII.B.2",
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3"
+     ],
+     "R02": [
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_060_VII.A",
+      "CGA024_070_VIII.A",
+      "CGA024_063_VII.B.3"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_060_VII.A",
+      "CGA024_080_VIII.H",
+      "CGA024_067_VII.D.3",
+      "CGA024_065_VII.D.1"
+     ],
+     "R04": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_037_VI.E.3",
+      "CGA024_030_VI.A",
+      "CGA024_062_VII.B.2"
+     ],
+     "R05": [
+      "CGA024_056_VI.Q",
+      "CGA024_057_VI.R.1",
+      "CGA024_040_VI.G",
+      "CGA024_041_VI.G.2",
+      "CGA024_058_VI.R.2"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_062_VII.B.2"
+     ],
+     "R07": [
+      "CGA024_037_VI.E.3",
+      "CGA024_055_VI.P",
+      "CGA024_041_VI.G.2",
+      "CGA024_033_VI.D",
+      "CGA024_042_VI.G.2"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_062_VII.B.2",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q",
+      "CGA024_058_VI.R.2"
+     ]
+    },
+    "top1": 3,
+    "top3": 4,
+    "top5": 5,
+    "better": [
+     "R02",
+     "R03",
+     "R07",
+     "R08"
+    ],
+    "worse": [
+     "R04",
+     "R05"
+    ]
+   },
+   "combined": {
+    "ranks": {
+     "R01": 1,
+     "R02": 1,
+     "R03": 1,
+     "R04": 2,
+     "R05": 1,
+     "R06": 1,
+     "R07": 14,
+     "R08": 6
+    },
+    "first_five": {
+     "R01": [
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_062_VII.B.2"
+     ],
+     "R02": [
+      "CGA024_070_VIII.A",
+      "CGA024_075_VIII.C.4",
+      "CGA024_080_VIII.H",
+      "CGA024_063_VII.B.3",
+      "CGA024_069_VII.E.1"
+     ],
+     "R03": [
+      "CGA024_069_VII.E.1",
+      "CGA024_067_VII.D.3",
+      "CGA024_080_VIII.H",
+      "CGA024_060_VII.A",
+      "CGA024_063_VII.B.3"
+     ],
+     "R04": [
+      "CGA024_037_VI.E.3",
+      "CGA024_033_VI.D",
+      "CGA024_034_VI.E",
+      "CGA024_035_VI.E.1",
+      "CGA024_030_VI.A"
+     ],
+     "R05": [
+      "CGA024_057_VI.R.1",
+      "CGA024_056_VI.Q",
+      "CGA024_041_VI.G.2",
+      "CGA024_022_III.S",
+      "CGA024_040_VI.G"
+     ],
+     "R06": [
+      "CGA024_067_VII.D.3",
+      "CGA024_060_VII.A",
+      "CGA024_069_VII.E.1",
+      "CGA024_068_VII.E.1",
+      "CGA024_063_VII.B.3"
+     ],
+     "R07": [
+      "CGA024_037_VI.E.3",
+      "CGA024_041_VI.G.2",
+      "CGA024_012_III.I",
+      "CGA024_055_VI.P",
+      "CGA024_044_VI.H"
+     ],
+     "R08": [
+      "CGA024_057_VI.R.1",
+      "CGA024_058_VI.R.2",
+      "CGA024_040_VI.G",
+      "CGA024_056_VI.Q",
+      "CGA024_060_VII.A"
+     ]
+    },
+    "top1": 5,
+    "top3": 6,
+    "top5": 6,
+    "better": [
+     "R03",
+     "R04",
+     "R07",
+     "R08"
+    ],
+    "worse": []
+   }
+  }
+ }
+}
