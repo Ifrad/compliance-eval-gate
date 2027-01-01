@@ -1,4 +1,4 @@
-"""Try four changes to the search, one at a time, against the first results (the baseline).
+"""Try five changes to the search, one at a time, against the first results (the baseline).
 
 Run: .venv/bin/python src/experiments.py   (same database and model as search.py)
 
@@ -7,6 +7,7 @@ A         search whole chunks with the exact APL quote
 B         search whole chunks with both, then combine
 C         search single sentences and list items with the plain rule, return the parent chunk
 D         B and C together
+E         like C, but with the exact APL quote instead of the plain rule
 Only data/rules.json is used. data/rules_proposed.json is kept aside as a fair test for later.
 """
 import json
@@ -25,6 +26,7 @@ SETUPS = {  # name: (where to search, which wordings to search with)
     "B": ("chunks", ["rule", "apl_quote"]),
     "C": ("pieces", ["rule"]),
     "D": ("pieces", ["rule", "apl_quote"]),
+    "E": ("pieces", ["apl_quote"]),
 }
 
 
