@@ -1,0 +1,66 @@
+[
+  {
+    "id": "R01",
+    "rule": "Members get 60 calendar days to file an appeal, counted from the date on the plan's denial letter.",
+    "apl_quote": "Members must file an appeal within 60 calendar days from the date of the NOA.",
+    "apl_chunk_id": "APL21-011_027_Policy.IV.A",
+    "apl_page": 14,
+    "expected_policy_chunk_id": "CGA024_060_VII.A"
+  },
+  {
+    "id": "R02",
+    "rule": "Members get 120 calendar days to request a state hearing, counted from the date on the letter saying their appeal was turned down.",
+    "apl_quote": "Federal regulations require members to request a state hearing within 120 calendar days from the date of a NAR informing the member that an adverse benefit decision has been upheld.",
+    "apl_chunk_id": "APL21-011_041_Policy.VI.A",
+    "apl_page": 20,
+    "expected_policy_chunk_id": "CGA024_070_VIII.A"
+  },
+  {
+    "id": "R03",
+    "rule": "When an appeal overturns the plan's decision, the member must get the services within 72 hours.",
+    "apl_quote": "MCPs must authorize or provide services no later than 72 hours from the date the determination is reversed.",
+    "apl_chunk_id": "APL21-011_038_Policy.IV.G",
+    "apl_page": 18,
+    "expected_policy_chunk_id": "CGA024_069_VII.E.1"
+  },
+  {
+    "id": "R04",
+    "rule": "There is no deadline for a grievance. Members can file one whenever they want.",
+    "apl_quote": "MCPs must adopt the standard that is least restrictive to members and allow grievances to be filed at any time in accordance with federal regulations.",
+    "apl_chunk_id": "APL21-011_021_Policy.III.A",
+    "apl_page": 11,
+    "expected_policy_chunk_id": "CGA024_033_VI.D"
+  },
+  {
+    "id": "R05",
+    "rule": "If a grievance takes longer than 30 days to settle, the plan must write to the member, say where things stand and when it expects to finish.",
+    "apl_quote": "In the event that resolution of a standard grievance is not reached within 30 calendar days as required, the MCP must notify the member in writing of the status of the grievance and the estimated date of resolution.",
+    "apl_chunk_id": "APL21-011_024_Policy.III.C.2",
+    "apl_page": 12,
+    "expected_policy_chunk_id": "CGA024_057_VI.R.1"
+  },
+  {
+    "id": "R06",
+    "rule": "When a fast-tracked appeal is decided, the plan must make a real attempt to tell the member the result by speaking to them.",
+    "apl_quote": "Additionally, MCPs are required to make reasonable efforts to provide the member with oral notice of the expedited appeal resolution.",
+    "apl_chunk_id": "APL21-011_032_Policy.IV.D",
+    "apl_page": 15,
+    "expected_policy_chunk_id": "CGA024_067_VII.D.3"
+  },
+  {
+    "id": "R07",
+    "rule": "If staff cannot tell whether a member is just asking a question or is unhappy about something, they must treat it as a grievance.",
+    "apl_quote": "If the MCP is unable to distinguish between a grievance and an inquiry, it must be considered a grievance.",
+    "apl_chunk_id": "APL21-011_004_Policy.I.A",
+    "apl_page": 2,
+    "expected_policy_chunk_id": "CGA024_016_III.M"
+  },
+  {
+    "id": "R08",
+    "rule": "The plan's records must show the day and the time each grievance came in.",
+    "apl_quote": "The date and time of receipt of the grievance or appeal.",
+    "apl_chunk_id": "APL21-011_052_Policy.VII.F",
+    "apl_page": 22,
+    "expected_policy_chunk_id": "CGA024_085_XI"
+  }
+]

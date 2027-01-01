@@ -1,0 +1,446 @@
+{
+ "baseline keyword": {
+  "top1": 6,
+  "top3": 6,
+  "top5": 6,
+  "rules": {
+   "P09": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_040_VI.G": 3,
+     "CGA024_056_VI.Q": 1
+    },
+    "first_five": [
+     "CGA024_056_VI.Q",
+     "CGA024_068_VII.E.1",
+     "CGA024_040_VI.G",
+     "CGA024_053_VI.N",
+     "CGA024_080_VIII.H"
+    ]
+   },
+   "P10": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_060_VII.A": 1
+    },
+    "first_five": [
+     "CGA024_060_VII.A",
+     "CGA024_067_VII.D.3",
+     "CGA024_018_III.O",
+     "CGA024_030_VI.A",
+     "CGA024_036_VI.E.2"
+    ]
+   },
+   "P11": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_065_VII.D.1": 1,
+     "CGA024_066_VII.D.2": 3
+    },
+    "first_five": [
+     "CGA024_065_VII.D.1",
+     "CGA024_063_VII.B.3",
+     "CGA024_066_VII.D.2",
+     "CGA024_080_VIII.H",
+     "CGA024_061_VII.B.1"
+    ]
+   },
+   "P12": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_083_IX.B": 1
+    },
+    "first_five": [
+     "CGA024_083_IX.B",
+     "CGA024_018_III.O",
+     "CGA024_051_VI.L",
+     "CGA024_059_VI.S",
+     "CGA024_041_VI.G.2"
+    ]
+   },
+   "P13": {
+    "rank": 17,
+    "found": false,
+    "accepted_ranks": {
+     "CGA024_055_VI.P": 42,
+     "CGA024_030_VI.A": 17
+    },
+    "first_five": [
+     "CGA024_044_VI.H",
+     "CGA024_053_VI.N",
+     "CGA024_059_VI.S",
+     "CGA024_026_III.W",
+     "CGA024_070_VIII.A"
+    ]
+   },
+   "P14": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_062_VII.B.2": 16,
+     "CGA024_069_VII.E.1": 1,
+     "CGA024_086_XII": 51
+    },
+    "first_five": [
+     "CGA024_069_VII.E.1",
+     "CGA024_066_VII.D.2",
+     "CGA024_034_VI.E",
+     "CGA024_064_VII.C",
+     "CGA024_061_VII.B.1"
+    ]
+   },
+   "P15": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_058_VI.R.2": 1,
+     "CGA024_046_VI.H.2": 4
+    },
+    "first_five": [
+     "CGA024_058_VI.R.2",
+     "CGA024_080_VIII.H",
+     "CGA024_047_VI.H.3",
+     "CGA024_046_VI.H.2",
+     "CGA024_067_VII.D.3"
+    ]
+   }
+  }
+ },
+ "baseline meaning": {
+  "top1": 3,
+  "top3": 7,
+  "top5": 7,
+  "rules": {
+   "P09": {
+    "rank": 2,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_040_VI.G": 2,
+     "CGA024_056_VI.Q": 3
+    },
+    "first_five": [
+     "CGA024_057_VI.R.1",
+     "CGA024_040_VI.G",
+     "CGA024_056_VI.Q",
+     "CGA024_047_VI.H.3",
+     "CGA024_058_VI.R.2"
+    ]
+   },
+   "P10": {
+    "rank": 3,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_060_VII.A": 3
+    },
+    "first_five": [
+     "CGA024_069_VII.E.1",
+     "CGA024_062_VII.B.2",
+     "CGA024_060_VII.A",
+     "CGA024_034_VI.E",
+     "CGA024_061_VII.B.1"
+    ]
+   },
+   "P11": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_065_VII.D.1": 1,
+     "CGA024_066_VII.D.2": 2
+    },
+    "first_five": [
+     "CGA024_065_VII.D.1",
+     "CGA024_066_VII.D.2",
+     "CGA024_061_VII.B.1",
+     "CGA024_043_VI.G",
+     "CGA024_062_VII.B.2"
+    ]
+   },
+   "P12": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_083_IX.B": 1
+    },
+    "first_five": [
+     "CGA024_083_IX.B",
+     "CGA024_062_VII.B.2",
+     "CGA024_060_VII.A",
+     "CGA024_057_VI.R.1",
+     "CGA024_082_IX.A"
+    ]
+   },
+   "P13": {
+    "rank": 2,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_055_VI.P": 2,
+     "CGA024_030_VI.A": 5
+    },
+    "first_five": [
+     "CGA024_053_VI.N",
+     "CGA024_055_VI.P",
+     "CGA024_083_IX.B",
+     "CGA024_033_VI.D",
+     "CGA024_030_VI.A"
+    ]
+   },
+   "P14": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_062_VII.B.2": 1,
+     "CGA024_069_VII.E.1": 2,
+     "CGA024_086_XII": 14
+    },
+    "first_five": [
+     "CGA024_062_VII.B.2",
+     "CGA024_069_VII.E.1",
+     "CGA024_067_VII.D.3",
+     "CGA024_060_VII.A",
+     "CGA024_066_VII.D.2"
+    ]
+   },
+   "P15": {
+    "rank": 2,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_058_VI.R.2": 2,
+     "CGA024_046_VI.H.2": 3
+    },
+    "first_five": [
+     "CGA024_057_VI.R.1",
+     "CGA024_058_VI.R.2",
+     "CGA024_046_VI.H.2",
+     "CGA024_047_VI.H.3",
+     "CGA024_040_VI.G"
+    ]
+   }
+  }
+ },
+ "baseline combined": {
+  "top1": 6,
+  "top3": 7,
+  "top5": 7,
+  "rules": {
+   "P09": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_040_VI.G": 2,
+     "CGA024_056_VI.Q": 1
+    },
+    "first_five": [
+     "CGA024_056_VI.Q",
+     "CGA024_040_VI.G",
+     "CGA024_057_VI.R.1",
+     "CGA024_053_VI.N",
+     "CGA024_068_VII.E.1"
+    ]
+   },
+   "P10": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_060_VII.A": 1
+    },
+    "first_five": [
+     "CGA024_060_VII.A",
+     "CGA024_034_VI.E",
+     "CGA024_061_VII.B.1",
+     "CGA024_069_VII.E.1",
+     "CGA024_030_VI.A"
+    ]
+   },
+   "P11": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_065_VII.D.1": 1,
+     "CGA024_066_VII.D.2": 2
+    },
+    "first_five": [
+     "CGA024_065_VII.D.1",
+     "CGA024_066_VII.D.2",
+     "CGA024_061_VII.B.1",
+     "CGA024_063_VII.B.3",
+     "CGA024_080_VIII.H"
+    ]
+   },
+   "P12": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_083_IX.B": 1
+    },
+    "first_five": [
+     "CGA024_083_IX.B",
+     "CGA024_062_VII.B.2",
+     "CGA024_051_VI.L",
+     "CGA024_060_VII.A",
+     "CGA024_084_X"
+    ]
+   },
+   "P13": {
+    "rank": 2,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_055_VI.P": 9,
+     "CGA024_030_VI.A": 2
+    },
+    "first_five": [
+     "CGA024_053_VI.N",
+     "CGA024_030_VI.A",
+     "CGA024_044_VI.H",
+     "CGA024_029_V",
+     "CGA024_051_VI.L"
+    ]
+   },
+   "P14": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_062_VII.B.2": 8,
+     "CGA024_069_VII.E.1": 1,
+     "CGA024_086_XII": 29
+    },
+    "first_five": [
+     "CGA024_069_VII.E.1",
+     "CGA024_066_VII.D.2",
+     "CGA024_061_VII.B.1",
+     "CGA024_064_VII.C",
+     "CGA024_034_VI.E"
+    ]
+   },
+   "P15": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_058_VI.R.2": 1,
+     "CGA024_046_VI.H.2": 2
+    },
+    "first_five": [
+     "CGA024_058_VI.R.2",
+     "CGA024_046_VI.H.2",
+     "CGA024_047_VI.H.3",
+     "CGA024_057_VI.R.1",
+     "CGA024_067_VII.D.3"
+    ]
+   }
+  }
+ },
+ "E keyword": {
+  "top1": 5,
+  "top3": 7,
+  "top5": 7,
+  "rules": {
+   "P09": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_040_VI.G": 2,
+     "CGA024_056_VI.Q": 1
+    },
+    "first_five": [
+     "CGA024_056_VI.Q",
+     "CGA024_040_VI.G",
+     "CGA024_068_VII.E.1",
+     "CGA024_070_VIII.A",
+     "CGA024_004_III.A"
+    ]
+   },
+   "P10": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_060_VII.A": 1
+    },
+    "first_five": [
+     "CGA024_060_VII.A",
+     "CGA024_034_VI.E",
+     "CGA024_059_VI.S",
+     "CGA024_081_VIII.I",
+     "CGA024_067_VII.D.3"
+    ]
+   },
+   "P11": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_065_VII.D.1": 1,
+     "CGA024_066_VII.D.2": 8
+    },
+    "first_five": [
+     "CGA024_065_VII.D.1",
+     "CGA024_056_VI.Q",
+     "CGA024_063_VII.B.3",
+     "CGA024_029_V",
+     "CGA024_002_I"
+    ]
+   },
+   "P12": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_083_IX.B": 1
+    },
+    "first_five": [
+     "CGA024_083_IX.B",
+     "CGA024_018_III.O",
+     "CGA024_025_III.V",
+     "CGA024_060_VII.A",
+     "CGA024_004_III.A"
+    ]
+   },
+   "P13": {
+    "rank": 1,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_055_VI.P": 1,
+     "CGA024_030_VI.A": 2
+    },
+    "first_five": [
+     "CGA024_055_VI.P",
+     "CGA024_030_VI.A",
+     "CGA024_056_VI.Q",
+     "CGA024_060_VII.A",
+     "CGA024_034_VI.E"
+    ]
+   },
+   "P14": {
+    "rank": 2,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_062_VII.B.2": 2,
+     "CGA024_069_VII.E.1": 5,
+     "CGA024_086_XII": 8
+    },
+    "first_five": [
+     "CGA024_071_VIII.B",
+     "CGA024_062_VII.B.2",
+     "CGA024_067_VII.D.3",
+     "CGA024_005_III.B",
+     "CGA024_069_VII.E.1"
+    ]
+   },
+   "P15": {
+    "rank": 3,
+    "found": true,
+    "accepted_ranks": {
+     "CGA024_058_VI.R.2": 3,
+     "CGA024_046_VI.H.2": 5
+    },
+    "first_five": [
+     "CGA024_047_VI.H.3",
+     "CGA024_067_VII.D.3",
+     "CGA024_058_VI.R.2",
+     "CGA024_044_VI.H",
+     "CGA024_046_VI.H.2"
+    ]
+   }
+  }
+ }
+}
