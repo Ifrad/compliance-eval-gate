@@ -1,10 +1,13 @@
-"""Search the policy chunks three ways: keyword, meaning, and both combined. All local and free.
+"""Find the policy chunks that match a rule. This is setup E, the winner of the experiments:
+keyword search over single sentences and list items, using the exact APL quote.
 
-Needs: docker compose up -d --wait     (Postgres with pgvector)
-       ollama pull nomic-embed-text    (embedding model)
-Run:   .venv/bin/python src/search.py  (loads the chunks, then tests every rule)
+Needs: docker compose up -d --wait     (Postgres; no AI model is needed for this search)
+Run:   .venv/bin/python src/search.py  (shows the top 5 for each rule in data/rules.json)
+
+The whole-chunk and meaning searches below are kept so experiments.py can repeat the comparison.
 """
 import json
+import re
 import urllib.request
 
 import psycopg
@@ -37,7 +40,7 @@ def searchable(chunk):
 
 def load(db):
     """Rebuild the table from the chunk file, so it can never be out of date."""
-    chunks = json.loads((PROCESSED / "CGA024_chunks.json").read_text(encoding="utf-8"))
+    chunks = read_chunks()
     texts = [searchable(c) for c in chunks]
     vectors, _ = embed(texts, "document")
     db.execute("CREATE EXTENSION IF NOT EXISTS vector")
@@ -75,44 +78,67 @@ def combine(*rankings, k=60):
     return sorted(scores, key=lambda i: (-scores[i], i))
 
 
-def search_all(db, question):
-    keyword, meaning = keyword_search(db, question), meaning_search(db, question)
-    return {"keyword": keyword, "meaning": meaning, "combined": combine(keyword, meaning)}
+def split_pieces(text):
+    """Cut a chunk's text into sentences and list items. '1.' or 'P.O.' does not end a sentence."""
+    pieces = []
+    for line in text.split("\n"):
+        marker = re.match(r"(?:\w{1,2}[.)]\s+)?", line)[0]
+        parts = re.split(r"(?<=[.?!])(?<!P\.O\.)\s+(?=[A-Z“\"])", line[len(marker):])
+        pieces += [marker + parts[0]] + parts[1:]
+    return pieces
+
+
+def load_pieces(db, chunks, with_meaning=True):
+    """One row per sentence or list item. Only the experiments need the meaning vectors."""
+    rows = []
+    for c in chunks:
+        path = " > ".join(c["section_path"])
+        rows += [(c["id"], f"{path}\n{p}") for p in split_pieces(c["text"])]
+    vectors = [] if with_meaning else [None] * len(rows)
+    for i in range(0, len(rows) if with_meaning else 0, 100):
+        vectors += embed([body for _, body in rows[i:i + 100]], "document")[0]
+    db.execute("CREATE EXTENSION IF NOT EXISTS vector")
+    db.execute("DROP TABLE IF EXISTS pieces")
+    db.execute("""CREATE TABLE pieces (
+        n int PRIMARY KEY, parent text NOT NULL, body text NOT NULL, embedding vector(768),
+        words tsvector GENERATED ALWAYS AS (to_tsvector('english', body)) STORED)""")
+    with db.cursor() as cur:
+        cur.executemany("INSERT INTO pieces (n, parent, body, embedding) VALUES (%s, %s, %s, %s)",
+                        [(n, parent, body, v) for n, ((parent, body), v) in enumerate(zip(rows, vectors))])
+    return len(rows)
+
+
+def parents(rows):
+    """Each chunk takes the place of its best piece."""
+    return list(dict.fromkeys(r[0] for r in rows))
+
+
+def keyword_pieces(db, question):
+    """Chunks ranked by their best sentence. Same scoring as keyword_search."""
+    return parents(db.execute("""
+        WITH q AS (SELECT replace(plainto_tsquery('english', %s)::text, '&', '|')::tsquery AS q)
+        SELECT parent FROM pieces, q WHERE words @@ q ORDER BY ts_rank(words, q, 1) DESC, n""", (question,)))
+
+
+def read_chunks():
+    return json.loads((PROCESSED / "CGA024_chunks.json").read_text(encoding="utf-8"))
+
+
+def search(db, apl_quote, limit=5):
+    """The default search. Returns full chunks, best first. Call load_pieces once before it."""
+    by_id = {c["id"]: c for c in read_chunks()}
+    return [by_id[i] for i in keyword_pieces(db, apl_quote)[:limit]]
 
 
 def main():
     rules = json.loads((ROOT / "data/rules.json").read_text(encoding="utf-8"))
     with psycopg.connect(DB) as db:
-        chunks, texts = load(db)
-        count = db.execute("SELECT count(*) FROM chunks").fetchone()[0]
-        longest = max(embed([t], "document")[1] for t in sorted(texts, key=len)[-5:])
-        print(f"{count} policy chunks loaded. Longest is {longest} tokens; {MODEL} reads {CONTEXT}.\n")
-        results = {r["id"]: search_all(db, r["rule"]) for r in rules}
-
-    kinds = ["keyword", "meaning", "combined"]
-    hits = {(kind, n): 0 for kind in kinds for n in (1, 3, 5)}
-    print("Position of the expected chunk (1 = first)\n" + "rule  " + "".join(f"{k:>10}" for k in kinds))
-    for r in rules:
-        row = ""
-        for kind in kinds:
-            ranking, wanted = results[r["id"]][kind], r["expected_policy_chunk_id"]
-            position = ranking.index(wanted) + 1 if wanted in ranking else None
-            for n in (1, 3, 5):
-                hits[kind, n] += position is not None and position <= n
-            row += f"{position or 'none':>10}"
-        print(f"{r['id']:<6}{row}")
-    for n in (1, 3, 5):
-        print(f"top {n} " + "".join(f"{hits[kind, n]:>8}/{len(rules)}" for kind in kinds))
-
-    paths = {c["id"]: " > ".join(c["section_path"]) for c in chunks}
-    print("\nWherever the expected chunk was not first:")
-    for r in rules:
-        for kind in kinds:
-            ranking = results[r["id"]][kind]
-            if ranking[:1] != [r["expected_policy_chunk_id"]]:
-                print(f"\n{r['id']} {kind}: {r['rule']}\n  wanted {r['expected_policy_chunk_id']}")
-                for position, i in enumerate(ranking[:5], 1):
-                    print(f"  {position}. {i}  {paths[i][:95]}")
+        load_pieces(db, read_chunks(), with_meaning=False)
+        for r in rules:
+            print(f"\n{r['id']}: {r['rule']}")
+            for n, c in enumerate(search(db, r["apl_quote"]), 1):
+                mark = "  <- expected" if c["id"] == r["expected_policy_chunk_id"] else ""
+                print(f"  {n}. {c['id']}{mark}")
 
 
 if __name__ == "__main__":

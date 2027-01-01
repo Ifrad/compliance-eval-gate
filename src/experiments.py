@@ -11,12 +11,12 @@ E         like C, but with the exact APL quote instead of the plain rule
 Only data/rules.json is used. data/rules_proposed.json is kept aside as a fair test for later.
 """
 import json
-import re
 
 import psycopg
 
 from extract import ROOT
-from search import DB, MODEL, combine, embed, keyword_search, load, meaning_search
+from search import (DB, MODEL, combine, embed, keyword_pieces, keyword_search, load, load_pieces,
+                    meaning_search, parents)
 
 OUT = ROOT / "data/search_experiments.json"
 KINDS = ["keyword", "meaning", "combined"]
@@ -28,45 +28,6 @@ SETUPS = {  # name: (where to search, which wordings to search with)
     "D": ("pieces", ["rule", "apl_quote"]),
     "E": ("pieces", ["apl_quote"]),
 }
-
-
-def split_pieces(text):
-    """Cut a chunk's text into sentences and list items. '1.' or 'P.O.' does not end a sentence."""
-    pieces = []
-    for line in text.split("\n"):
-        marker = re.match(r"(?:\w{1,2}[.)]\s+)?", line)[0]
-        parts = re.split(r"(?<=[.?!])(?<!P\.O\.)\s+(?=[A-Z“\"])", line[len(marker):])
-        pieces += [marker + parts[0]] + parts[1:]
-    return pieces
-
-
-def load_pieces(db, chunks):
-    rows = []
-    for c in chunks:
-        path = " > ".join(c["section_path"])
-        rows += [(c["id"], f"{path}\n{p}") for p in split_pieces(c["text"])]
-    vectors = []
-    for i in range(0, len(rows), 100):
-        vectors += embed([body for _, body in rows[i:i + 100]], "document")[0]
-    db.execute("DROP TABLE IF EXISTS pieces")
-    db.execute("""CREATE TABLE pieces (
-        n int PRIMARY KEY, parent text NOT NULL, body text NOT NULL, embedding vector(768) NOT NULL,
-        words tsvector GENERATED ALWAYS AS (to_tsvector('english', body)) STORED)""")
-    with db.cursor() as cur:
-        cur.executemany("INSERT INTO pieces (n, parent, body, embedding) VALUES (%s, %s, %s, %s)",
-                        [(n, parent, body, v) for n, ((parent, body), v) in enumerate(zip(rows, vectors))])
-    return len(rows)
-
-
-def parents(rows):
-    """Each chunk takes the place of its best piece."""
-    return list(dict.fromkeys(r[0] for r in rows))
-
-
-def keyword_pieces(db, question):  # same scoring as keyword_search
-    return parents(db.execute("""
-        WITH q AS (SELECT replace(plainto_tsquery('english', %s)::text, '&', '|')::tsquery AS q)
-        SELECT parent FROM pieces, q WHERE words @@ q ORDER BY ts_rank(words, q, 1) DESC, n""", (question,)))
 
 
 def meaning_pieces(db, question):  # same scoring as meaning_search

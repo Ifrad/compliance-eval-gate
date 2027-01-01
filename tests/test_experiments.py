@@ -4,8 +4,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-from experiments import parents, split_pieces
 from extract import PROCESSED
+from search import parents, split_pieces
 
 
 def test_split_pieces():
